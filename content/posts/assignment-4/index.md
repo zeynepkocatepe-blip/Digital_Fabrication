@@ -23,19 +23,13 @@ Then I added a second SG90 and another button. I used a mini breadboard to share
 
 My teacher designed the wooden box. I used the design file to cut the pieces on the xTool laser cutter and assembled them myself. The wood was about 3 mm thick.
 
-```
-{{< figure src="IMG_5333.jpg" width="400" >}}
-```
+{{< figure src="IMG_5333.jpg" width="400" alt="Cutting the panel with the two button holes on the xTool" >}}
 
-```
-{{< figure src="IMG_5339.jpg" width="400" >}}
-```
+{{< figure src="IMG_5339.jpg" width="400" alt="The slots along the sides of the wooden panels" >}}
 
 The two rectangular openings near the bottom are for the servos. The rest of the board has six rows of five plus-shaped holes. I used these holes to attach my obstacles.
 
-```
-{{< figure src="IMG_5340.jpg" width="400" >}}
-```
+{{< figure src="IMG_5340.jpg" width="400" alt="My assembled box before I added the parts" >}}
 
 ## Making the obstacles fit
 
@@ -47,9 +41,7 @@ Each hole was about 10.2 mm across and the arms were 2.5 mm wide. I drew each pe
 
 My first wave looked too narrow. I changed it to 51 mm wide and 43 mm tall, then extruded it by 7 mm. I used Linear Pattern to make a second one. When I copied the peg sketch to the opposite face, some of the crosses ended up outside the wave. I had to check the direction of the sketch as well as the spacing. Turning it 90 degrees would swap the two distances.
 
-```
-![My obstacle designs](obstacles.png)
-```
+{{< figure src="obstacles.png" width="600" alt="My obstacle designs" >}}
 
 [My obstacle designs in Onshape](https://cad.onshape.com/documents/5287321e3c8ccf326da96bb3/w/3cc401465d4f7e59541a4720/e/e593a5624c17c82ddca32d7f?renderMode=0&uiState=6b336cad082871fe91dc34ef)
 
@@ -57,19 +49,15 @@ My first wave looked too narrow. I changed it to 51 mm wide and 43 mm tall, then
 
 I sketched the flipper in Onshape with rounded ends and made it wider where it attaches to the servo. I 3D printed the flippers in black and the obstacles in pink.
 
-```
-![My flipper designs](flippers.png)
+{{< figure src="flippers.png" width="600" alt="My flipper designs" >}}
 
 I also designed two balls with different diameters in Onshape to see which size would work better with the distance between the obstacles and the flippers.
 
-![My pinball designs](balls.png)
-```
+{{< figure src="balls.png" width="400" alt="My pinball designs" >}}
 
 I fitted the servos into the two openings and put the buttons through the front panel. Underneath the board, I taped down the breadboard and some of the wires.
 
-```
-{{< figure src="IMG_5562.jpg" width="600" >}}
-```
+{{< figure src="IMG_5562.jpg" width="600" alt="The Pico, mini breadboard, two servos and button wires under the board" >}}
 
 [My flipper in Onshape](https://cad.onshape.com/documents/d0018ee91375488ee9d1ae7c/w/65c09e8af3a438dc7fb2a409/e/f20a7f0e2e819d9a0ce395eb?renderMode=0&uiState=6b336c74c6e24813a7a9b323) · [My pinball model in Onshape](https://cad.onshape.com/documents/ccb092d834d0425e872afbc5/w/90ae154b561f433c0ea4ff1a/e/4a6e598e668f6c1abc046317?renderMode=0&uiState=6b336c9045fdcb1e452acb82)
 
@@ -77,7 +65,7 @@ I fitted the servos into the two openings and put the buttons through the front 
 
 I originally used the same two values in the same order for both servos. Once I put the flippers on opposite sides, I needed one to turn clockwise and the other counterclockwise so both tips would go up. In this version I swapped 7100 and 2730 for servo 2 only.
 
-[MicroPython file](main.py)
+MicroPython file
 
 ```python
 from machine import Pin, PWM
@@ -108,9 +96,7 @@ while True:
 
 ## My assembled pinball machine
 
-```
-{{< figure src="IMG_5622.jpg" width="500" >}}
-```
+{{< figure src="IMG_5622.jpg" width="500" alt="Two pink waves, two flowers and the black flippers above the red buttons" >}}
 
 I put one wave in the top left and the other farther down on the right. I placed the flowers in the spaces between them. If I want to try a different layout, I can move the pink pieces without cutting another board.
 
