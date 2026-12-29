@@ -1,12 +1,9 @@
-```
 ---
 title: "Assignment 4: Building a Pinball Machine with Raspberry Pi Pico"
 date: 2026-12-29
 draft: false
 assignment: 4
 ---
-
-```
 
 I made a small pinball machine with a Raspberry Pi Pico 2. There are two red buttons at the front, one for each flipper. I wanted to be able to change the path of the ball, so I made obstacles that I could move around the board.
 
