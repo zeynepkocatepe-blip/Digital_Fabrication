@@ -15,7 +15,7 @@ I tried again and selected MicroPython (Raspberry Pi Pico) in Thonny. This time 
 
 I started with one button and one servo. I connected one side of the button to a GPIO pin and the other to GND. With `Pin.PULL_UP`, pressing the button gives me a 0. That’s why I used `== 0` in the code.
 
-Then I added a second SG90 and another button. I used a mini breadboard to share connections between the two servos. I had to figure out which holes were connected because my breadboard didn’t have the long red and blue strips on the sides.
+Then I added a second SG90 and another button. I used a mini breadboard to share connections between the two servos.
 
 ## Cutting the box
 
