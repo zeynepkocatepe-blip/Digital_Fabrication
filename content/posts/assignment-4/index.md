@@ -23,13 +23,19 @@ Then I added a second SG90 and another button. I used a mini breadboard to share
 
 My teacher designed the wooden box. I used the design file to cut the pieces on the xTool laser cutter and assembled them myself. The wood was about 3 mm thick.
 
-![Cutting the panel with the two button holes on the xTool](IMG_5333.jpg)
+```
+{{< figure src="IMG_5333.jpg" width="400" >}}
+```
 
-![The slots along the sides of the wooden panels](IMG_5339.jpg)
+```
+{{< figure src="IMG_5339.jpg" width="400" >}}
+```
 
 The two rectangular openings near the bottom are for the servos. The rest of the board has six rows of five plus-shaped holes. I used these holes to attach my obstacles.
 
-![My assembled box before I added the parts](IMG_5340.jpg)
+```
+{{< figure src="IMG_5340.jpg" width="400" >}}
+```
 
 ## Making the obstacles fit
 
@@ -61,7 +67,9 @@ I also designed two balls with different diameters in Onshape to see which size 
 
 I fitted the servos into the two openings and put the buttons through the front panel. Underneath the board, I taped down the breadboard and some of the wires.
 
-![The Pico, mini breadboard, two servos and button wires under the board](IMG_5562.jpg)
+```
+{{< figure src="IMG_5562.jpg" width="600" >}}
+```
 
 [My flipper in Onshape](https://cad.onshape.com/documents/d0018ee91375488ee9d1ae7c/w/65c09e8af3a438dc7fb2a409/e/f20a7f0e2e819d9a0ce395eb?renderMode=0&uiState=6b336c74c6e24813a7a9b323) · [My pinball model in Onshape](https://cad.onshape.com/documents/ccb092d834d0425e872afbc5/w/90ae154b561f433c0ea4ff1a/e/4a6e598e668f6c1abc046317?renderMode=0&uiState=6b336c9045fdcb1e452acb82)
 
@@ -100,9 +108,10 @@ while True:
 
 ## My assembled pinball machine
 
-![Two pink waves, two flowers and the black flippers above the red buttons](IMG_5622.jpg)
+```
+{{< figure src="IMG_5622.jpg" width="500" >}}
+```
 
 I put one wave in the top left and the other farther down on the right. I placed the flowers in the spaces between them. If I want to try a different layout, I can move the pink pieces without cutting another board.
 
 One thing I still need to check is whether the flippers work when I plug the Pico in without my Mac. When I tried that, they didn’t move. I had been running the file from Thonny, so my next step is to check that it’s saved on the Pico itself as `main.py` and test both buttons again.
-````
