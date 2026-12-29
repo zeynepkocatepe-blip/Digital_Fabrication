@@ -39,11 +39,23 @@ Each hole was about 10.2 mm across and the arms were 2.5 mm wide. I drew each pe
 
 My first wave looked too narrow. I changed it to 51 mm wide and 43 mm tall, then extruded it by 7 mm. I used Linear Pattern to make a second one. When I copied the peg sketch to the opposite face, some of the crosses ended up outside the wave. I had to check the direction of the sketch as well as the spacing. Turning it 90 degrees would swap the two distances.
 
+```
+![My obstacle designs](obstacles.png)
+```
+
 [My obstacle designs in Onshape](https://cad.onshape.com/documents/5287321e3c8ccf326da96bb3/w/3cc401465d4f7e59541a4720/e/e593a5624c17c82ddca32d7f?renderMode=0&uiState=6b336cad082871fe91dc34ef)
 
 ## Putting the flippers and electronics together
 
 I sketched the flipper in Onshape with rounded ends and made it wider where it attaches to the servo. I 3D printed the flippers in black and the obstacles in pink.
+
+```
+![My flipper designs](flippers.png)
+
+I also designed two balls with different diameters in Onshape to see which size would work better with the distance between the obstacles and the flippers.
+
+![My pinball designs](balls.png)
+```
 
 I fitted the servos into the two openings and put the buttons through the front panel. Underneath the board, I taped down the breadboard and some of the wires.
 
